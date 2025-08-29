@@ -1,0 +1,119 @@
+body{
+    margin:0; /*revome a marguem padrao do navegador*/
+}
+
+ul{
+    list-style: none; /*muda as bolinhas dos topicos*/
+    padding: 0; /*remove o espaco interno da lista*/
+}
+
+nav{
+    background-color: #161616;
+    padding: 0 40px; /*adiciona espaçamento interno a esquerda e a direita*/
+
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+h1, p {
+    color: #fff; /*defina a cor do texto*/
+}
+
+nav, ul {
+    display: flex;
+    flex-direction: row;
+    margin-left: auto;
+}
+
+li{
+    padding: 0 15px;
+    transition: all 0.5s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+li:hover,h1:hover{
+    cursor: pointer; /*some o mouse e aparece uma maozinha*/
+    opacity: 0.5; /*deixa o item mais claro ao passar o mouse*/
+}
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer{
+    background-color: #1f1f1f;
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+.footer-logo h2{
+    margin: 0;
+    color:  white;
+}
+.footer-contact h3,
+.footer-social h3{
+    margin-bottom: 10px; /*da um espaco abaixo dos subtitulos*/
+    color: white
+}
+
+.social-icons a{
+    color: #fff;
+    margin-right: 15px;
+    font-size: 15px;
+}
+
+.social-icons a:hover{
+    color: white;
+}
+div .footer-contact{
+    font-size: 15px;
+}
+main{
+    justify-content: space-between;
+    flex-direction: column;
+    justify-content:flex-start
+}
+
+  .container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px;
+    }
+
+    .info-section {
+      max-width: 30%;
+      margin-left: 0px;
+      margin-right: 30px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .info-section h3 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #262626;
+    }
+
+    .info-section{
+      list-style-type:none;
+      padding-left: 10px;
+      justify-content: space-around;
+    }
+
+    .info-section li {
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: #898989;
+    }
